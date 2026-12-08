@@ -1,4 +1,4 @@
-الكتابة
+
 HOG Commerce Bridge — Privacy Policy
 Last updated: December 8, 2026
 Application: HOG Commerce Bridge
