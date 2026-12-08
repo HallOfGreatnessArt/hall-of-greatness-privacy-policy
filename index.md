@@ -65,7 +65,7 @@ This Privacy Policy may be updated when the application's functionality, data-ha
 Any revised version will be published at this policy page, with an updated revision date.
 The published version will describe the application's applicable privacy and data-handling practices at the time of publication.
 11. Contact
-For privacy questions, data-related requests, or concerns about this application, please contact:
+For privacy questions, data-related requests, or concerns about this application, emadalshayeb1@yahoo.com contact:
 Email: emadalshayeb1@yahoo.com
 Application: HOG Commerce Bridge
 Business: HALL OF GREATNESS
